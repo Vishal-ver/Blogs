@@ -1,0 +1,9 @@
+.my_title
+{
+  font-size: 25px;
+  font-family: 'Courier New', Courier, monospace;
+  text-align: center;
+  text-transform: uppercase;
+  font-weight: 800;
+  margin: 2% 0% 2% 0%;
+}

@@ -1,0 +1,17 @@
+ .list-group-item {
+      background-color: #001f4d;
+      color: white;
+      border: none;
+      transition: 0.3s ease;
+    }
+
+    .list-group-item:hover {
+      background-color: #003080; /* lighter dark blue on hover */
+      color: #ffdd57; /* golden yellow text on hover */
+      cursor: pointer;
+    }
+
+    .dashbord_blog_image_height
+    {
+      height: 220px;
+    }
